@@ -1,5 +1,8 @@
 # نتائج الألعاب الأولمبية — Olympic results and medal records
 
+**أسئلة يجيبها:** هل اتسعت قاعدة الفائزين؟ وأي الدول تقدّمت أسرع؟
+**Questions it answers:** Did the medal base widen, and which countries improved fastest?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -53,3 +56,17 @@ LOG.md, CODE-GUIDE.md     سجل العمل ودليل الكود / work log and
 - أسماء اللجان تتغير تاريخياً (الاتحاد السوفيتي، روسيا، اللجنة الأولمبية الروسية، ألمانيا الشرقية/الغربية) والبرنامج لا يدمجها.
 - «فرق مختلطة» و«رياضيون محايدون» و«فريق اللاجئين» صفوف في الجدول وليست دولاً، ومعلّمة كذلك.
 - دورة ملبورن ١٩٥٦ لا تحمل كود دولة مستضيفة في اللقطة، فتُستثنى من تحليل أثر الاستضافة (وهو مذكور في تدقيق البيانات).
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.

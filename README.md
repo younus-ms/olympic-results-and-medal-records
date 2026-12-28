@@ -10,6 +10,8 @@
 **العربية** · تطبيق واحد، ملف HTML واحد، يعمل بدون إنترنت: لقطة كاملة من جداول الميداليات الرسمية لكل دورات الألعاب الأولمبية (صيفاً وشتاءً) من موقع اللجنة الأولمبية الدولية. عربي وإنجليزي، مع تحديد لغة الفتح، واتجاه RTL كامل.
 **English** · One app, one HTML file, works offline: a full snapshot of the official medal tables for every Olympic Games (summer and winter) from the IOC's Olympic Games site. Arabic and English with a configurable default language and full RTL.
 
+![الشاشة الرئيسية — Overview](shots/overview-ar.png)
+
 ## كيف تفتحه / How to open it
 انقر مزدوجاً على `Olympic-Results.html` (أو `dist/Olympic-Results.html`). لا يحتاج إنترنت ولا تثبيت. / Double-click `Olympic-Results.html`. No network, no install.
 
